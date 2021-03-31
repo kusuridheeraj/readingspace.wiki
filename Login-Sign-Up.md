@@ -1,0 +1,1 @@
+We will use fire base authentication and credentials of Gmail to provide login and signup features for the users
